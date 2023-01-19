@@ -14,7 +14,7 @@ const getRelatedEmployees = (managerId) => {
     console.log(managerId);
     const pessoasColaboradoras = employees.filter((employee) =>
       employee.managers.includes(managerId));
-    const colaboradores = pessoasColaboradoras.map((employee) => 
+    const colaboradores = pessoasColaboradoras.map((employee) =>
       `${employee.firstName} ${employee.lastName}`);
 
     return colaboradores;
