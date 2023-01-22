@@ -26,8 +26,8 @@ const calculateEntry = (entrants) => {
   const valores = { child: price.child * pessoas.child,
     adult: price.adult * pessoas.adult,
     senior: price.senior * pessoas.senior };
-    const total = valores.adult + valores.child + valores.senior;
-    return total;
+  const total = valores.adult + valores.child + valores.senior;
+  return total;
 };
 
 module.exports = { calculateEntry, countEntrants };
