@@ -34,16 +34,13 @@ const pegando = (obj) => {
 };
 
 const getEmployeesCoverage = (objeto) => {
-  const employee = employees.filter((ids) => ids.id);
-  if (busca(objeto) === undefined) {
+  if (!objeto) {
+    return employees.map((employee) => pegando(employee));
+  } if (!busca(objeto)) {
     throw new Error('Informações inválidas');
   }
-  if (objeto === undefined) {
-    return pegando(employee);
-  }
-  if (busca(objeto) !== undefined) {
-    return pegando(objeto);
-  }
+  const retorno = pegando(objeto);
+  return retorno;
 };
 
 module.exports = getEmployeesCoverage;
